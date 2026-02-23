@@ -1,0 +1,19 @@
+cat > .gitignore << EOF
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+storage/
+
+test.txt
+*.log
+
+.vscode/
+EOF
+# Исключаем все файлы в storage, кроме metadata.json
+storage/*
+!storage/metadata.json
+storage/*
+!storage/metadata.json
